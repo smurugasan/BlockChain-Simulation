@@ -35,3 +35,4 @@ What I Learned
 Building this project gave me a deep understanding of cryptographic hashing, proof-of-work mechanisms, and how the UTXO model prevents double-spending in decentralized systems.
 
 Screenshot Output
+<img width="1058" height="258" alt="image" src="https://github.com/user-attachments/assets/e20c8999-1b53-4abb-a748-3ec43bd1e957" />
