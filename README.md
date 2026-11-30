@@ -1,4 +1,5 @@
 Crypto Blockchain Simulation
+
 A C++ implementation of a cryptocurrency blockchain system that simulates real-world blockchain behavior including mining, transaction handling, and proof-of-work.
 
 Overview
